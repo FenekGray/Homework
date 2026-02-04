@@ -1,0 +1,184 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html,body {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    border: none;
+    background-color: transparent;
+}
+hr {
+    width: 1440px;
+}
+
+.header {
+    width: 1440px;
+    height: 70px;
+    background-color: #2965F1;
+    padding: 23px 0;
+}
+
+.name {
+width: 146px;
+height: 24px;
+color:white;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+
+.main_info {
+    background-color: #FAFAFF;
+    width: 1440px;
+    height: 1024px;
+}
+
+.full_name {
+    width: 552px;
+    height: 58px;
+    padding: 60px 0;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.about {
+    width: 799px;
+    height: 22px;
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 15px;
+}
+
+.fox {
+    width: 715px;
+}
+
+.second_elm {
+}
+
+.select {
+    width: 150px;
+    height: 36px;
+    margin-top: 100px;
+    border-radius: 5px;
+    appearance: none;
+    background-image: url(./img/ep_arrow-down.svg);
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+.rating_game {
+}
+
+.list {
+    margin-top: 25px;
+    list-style-image: url(./img/solar_map-arrow-up-bold.svg);
+    list-style-position: inside;
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.fav_book {
+    margin-bottom: 25px;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.name_book {
+    list-style: decimal;
+    list-style-position: inside;
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.skills {
+    margin-bottom: 25px;    
+}
+
+.box_1 {
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.add {
+    width: 446px;
+    height: 36px;
+    margin-bottom: 60px;
+}
+
+.space_text {
+    border: 1px;
+    border-radius: 5px;
+    height: 36px;
+}
+
+.btm {
+    width: 125px;
+    height: 36px;
+    border-radius: 5px;
+    background-color: rgba(41, 101, 241, 1);
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+    color: #FAFAFF;
+
+}
+
+.table {
+    margin: 60px 0 100px;
+    border: 5px;
+    border-color: rgba(149, 161, 187, 1);
+    border-style: solid;
+}
+
+td  {
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0px;
+}
+.footer {
+    width: 1440px;
+    height: 70px;
+    background-color: #A3A7FF4D;
+    padding: 26px 0 27px 1px ;
+}
+.url_end {
+}

@@ -3,36 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <title>It-incubator precourse</title>
 </head>
 <body>
-    <header>
-        <span>IT-INCUBATOR</span>
+    <header class="header">
+        <span class="name">IT-INCUBATOR</span>
     </header>
-    <section data-cy="hw1-section-main-pre">
-       <h1>Фатеев Артем Андреевич</h1>
-       <p>Работаю в компании ОАО "РЖД", люблю позалипать в компьютерные игры.В целом обычный, заурядный человек. Как таковых хобби и увлечений нет, ибо хобби сейчас это очень дорого.</p>
-       <img src="https://faunistics.com/wp-content/uploads/2020/01/1-1.jpg" alt="FenekGray">
+    <section class="main_info" csdata-cy="hw1-section-main-pre">
+       <h1 class="full_name">Фатеев Артем Андреевич</h1>
+       <p class="about">Работаю в компании ОАО "РЖД", люблю позалипать в компьютерные игры.В целом обычный, заурядный человек. Как таковых хобби и увлечений нет, ибо хобби сейчас это очень дорого.</p>
+       <img class="fox" src="https://faunistics.com/wp-content/uploads/2020/01/1-1.jpg" alt="FenekGray">
     </section>
-    <section data-cy="hw1-section-about-pre">
-        <select name="City" id="Main_City">
+    <section class="second_elm" data-cy="hw1-section-about-pre">
+        <select class="select" name="City" id="Main_City">
             <option value="">Москва</option>
             <option selected value="">Энгельс</option>
             <option value="">Астрахань</option>
             <option value="">Томск</option>
             <option value="">Воронеж</option>
        </select>
-        <div data-cy="hw1-unordered-list-box-pre">
-             <h2>Рейтинг любимых игр</h2>
-             <ul>
+        <div class="game" data-cy="hw1-unordered-list-box-pre">
+             <h2 class="rating_game">Рейтинг любимых игр</h2>
+             <ul class="list">
                     <li>StalcraftX</li>
                     <li>Gothic II</li>
                     <li>Starcraft II</li>
                 </ul>
         </div>
-        <div data-cy="hw1-ordered-list-box-pre">
-            <h2>Рейтинг любимых книг</h2>
-                <ol>
+        <div class="book" data-cy="hw1-ordered-list-box-pre">
+            <h2 class="fav_book">Рейтинг любимых книг</h2>
+                <ol class="name_book">
                     <li>Г. Белых,Л.Пантелеев "Республика ШКИД"</li>
                     <li>А. Бхаргава "Грокаем алгоритмы"</li>
                     <li>Марк Твен "Приключения Гекльберри Финна"</li>
@@ -40,34 +44,34 @@
                 </ol>
         </div>
         <div data-cy="hw1-skills-box-pre">
-            <h2>Мои скиллы</h2>
+            <h2 class="skills">Мои скиллы</h2>
             <label for="html">
-                <input id="html" type="checkbox" name="HTML" checked>
+                <input class="box_1" id="html" type="checkbox" name="HTML" checked>
                     HTML5
             </label>
             <label for="css">
-                <input id="css" type="checkbox" name="HTML" checked>
+                <input class="box_1" id="css" type="checkbox" name="HTML" checked>
                     CSS3
             </label>
             <label for="JavaScript">
-                <input id="JavaScript" type="checkbox" name="HTML">
+                <input class="box_1" id="JavaScript" type="checkbox" name="HTML">
                     JavaScript
             </label>
             <label for="TypeScript">
-                <input id="TypeScript" type="checkbox" name="HTML">
+                <input class="box_1" id="TypeScript" type="checkbox" name="HTML">
                     TypeScript
             </label>
             <label for="php">
-                <input id="php" type="checkbox" name="HTML">
+                <input class="box_1" id="php" type="checkbox" name="HTML">
                     PHP
             </label>
         </div>
-           <form>
-            <input placeholder="Новый скилл" type="text">
-            <button>Добавить</button>
-            <hr>
+           <form class="add">
+            <input class="space_text" placeholder="Новый скилл" type="text">
+            <button class="btm">Добавить</button>
          </form>
-        <table border="" data-cy="hw-about-table-pre">
+         <hr>
+        <table class="table" border="" data-cy="hw-about-table-pre">
            <tr>
                         <th>п/п</th>
                         <th>Наименование</th>
@@ -94,8 +98,8 @@
                     </tr>
         </table>
     </section>
-    <footer data-cy="hw-footer-pre">
-       <a href="https://it-incubator.io/">it-incubator</a>
+    <footer class="footer" data-cy="hw-footer-pre">
+       <a class="url_end" href="https://it-incubator.io/">it-incubator</a>
     </footer>
 </body>
 </html>
