@@ -1,105 +1,112 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style.css">
+    <!-- Здесь должны быть три тега c сервиса Google fonts для подключения шрифтов  -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
     <title>It-incubator precourse</title>
 </head>
-<body>
-    <header class="header">
-        <span class="name">IT-INCUBATOR</span>
+<body data-cy="hw2-body">
+    <header data-cy="hw2-header">
+        <span data-cy="hw2-header-span">IT-INCUBATOR</span>
     </header>
-    <section class="main_info" csdata-cy="hw1-section-main-pre">
-       <h1 class="full_name">Фатеев Артем Андреевич</h1>
-       <p class="about">Работаю в компании ОАО "РЖД", люблю позалипать в компьютерные игры.В целом обычный, заурядный человек. Как таковых хобби и увлечений нет, ибо хобби сейчас это очень дорого.</p>
-       <img class="fox" src="https://faunistics.com/wp-content/uploads/2020/01/1-1.jpg" alt="FenekGray">
+
+    <section class="main-section" data-cy="hw2-section-main-pre">
+        <h1 class="main-title" data-cy="hw2-main-title">Иванов Иван Иванович</h1>
+        <p class="main-text" data-cy="hw2-text">Работаю в IT-INCUBATOR-е. Люблю HTML, CSS и все, что связано с frontend разработкой.</p>
+        <img class="main-image" data-cy="hw2-main-image" src="https://abbtech.az/storage/uploads/files/1687508692_1615533694-frontendd.svg" alt="">
     </section>
-    <section class="second_elm" data-cy="hw1-section-about-pre">
-        <select class="select" name="City" id="Main_City">
-            <option value="">Москва</option>
-            <option selected value="">Энгельс</option>
-            <option value="">Астрахань</option>
-            <option value="">Томск</option>
-            <option value="">Воронеж</option>
-       </select>
-        <div class="game" data-cy="hw1-unordered-list-box-pre">
-             <h2 class="rating_game">Рейтинг любимых игр</h2>
-             <ul class="list">
-                    <li>StalcraftX</li>
-                    <li>Gothic II</li>
-                    <li>Starcraft II</li>
-                </ul>
+
+    <section class="about-section" data-cy="hw2-section-about-pre">
+        <select data-cy="hw2-select-pre" name="" data-cy="">
+            <option value="">Paris</option>
+            <option value="" selected>Minsk</option>
+            <option value="">Milan</option>
+        </select>
+
+        <div>
+            <h2 class="section-title" data-cy="hw2-section-title-pre">Любимые фреймворки</h2>
+            <ul class="frameworks-list" data-cy="hw2-frameworks-list-pre">
+                <li>React</li>
+                <li>Angular</li>
+                <li>Vue</li>
+            </ul>
         </div>
-        <div class="book" data-cy="hw1-ordered-list-box-pre">
-            <h2 class="fav_book">Рейтинг любимых книг</h2>
-                <ol class="name_book">
-                    <li>Г. Белых,Л.Пантелеев "Республика ШКИД"</li>
-                    <li>А. Бхаргава "Грокаем алгоритмы"</li>
-                    <li>Марк Твен "Приключения Гекльберри Финна"</li>
-                    <li>Л.Н. Толстой "Война и Мир"</li>
-                </ol>
+        <div>
+            <h2 class="section-title" data-cy="hw2-section-title-pre">Рейтинг любимых книг</h2>
+            <ol class="books-list" data-cy="hw2-books-list-pre">
+                <li>HTML5+CSS3. Основы современного web-дизайна</li>
+                <li>HTML5, CSS3 и JavaScript. Исчерпывающее руководство</li>
+                <li>HTML5+CSS3. Разработка сайтов для любых браузеров и устройств. 2-е издание</li>
+            </ol>
         </div>
-        <div data-cy="hw1-skills-box-pre">
-            <h2 class="skills">Мои скиллы</h2>
-            <label for="html">
-                <input class="box_1" id="html" type="checkbox" name="HTML" checked>
-                    HTML5
+        <div>
+            <h2 class="section-title" data-cy="hw2-section-title-pre">Мои скиллы</h2>
+            <label class="label" data-cy="hw2-label-pre" for="1">
+                <input type="checkbox" checked name="" id="1">
+                HTML5
             </label>
-            <label for="css">
-                <input class="box_1" id="css" type="checkbox" name="HTML" checked>
-                    CSS3
+    
+            <label class="label" data-cy="hw2-label-pre" for="2">
+                <input type="checkbox" checked name="" id="2">
+                CSS3
             </label>
-            <label for="JavaScript">
-                <input class="box_1" id="JavaScript" type="checkbox" name="HTML">
-                    JavaScript
+    
+            <label class="label" data-cy="hw2-label-pre" for="3">
+                <input type="checkbox" name="" id="3">
+                JavaScript
             </label>
-            <label for="TypeScript">
-                <input class="box_1" id="TypeScript" type="checkbox" name="HTML">
-                    TypeScript
+    
+            <label class="label" data-cy="hw2-label-pre" for="4">
+                <input type="checkbox" name="" id="4">
+                Jquery
             </label>
-            <label for="php">
-                <input class="box_1" id="php" type="checkbox" name="HTML">
-                    PHP
+    
+            <label class="label" data-cy="hw2-label-pre" for="5">
+                <input type="checkbox" name="" id="5">
+                React
             </label>
         </div>
-           <form class="add">
-            <input class="space_text" placeholder="Новый скилл" type="text">
-            <button class="btm">Добавить</button>
-         </form>
-         <hr>
-        <table class="table" data-cy="hw-about-table-pre">
-           <tr>
-                        <th>п/п</th>
-                        <th>Наименование</th>
-                        <th>Название комплектующего</th>
-                    </tr>
-                    <tr>
-                        <td>1</td>
-                        <td>Процессор</td>
-                        <td>i7-4770</td>
-                    </tr>
-                    <tr>
-                        <td>2</td>
-                        <td>Оперативная память</td>
-                        <td>DDR3 16gb</td>
-                    </tr>
-                    <tr>
-                        <td>3</td>
-                        <td>Видеокарта</td>
-                        <td>CMP 40hx</td>
-                    </tr>
-                    <tr>
-                        <td colspan="2">Итого</td>
-                        <td>Жить можно</td>
-                    </tr>
+        
+        <input class="text-field" data-cy="hw2-text-field-pre" type="text" placeholder="Новый скилл">
+        <button class="btn" data-cy="hw2-btn-pre">Добавить</button>
+        
+        <hr class="line" data-cy="hw2-line-pre">
+
+        <table data-cy="hw2-about-table-pre" border="1">
+            <tr>
+                <th>п/п</th>
+                <th>Наименование</th>
+                <th>Количество</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Монитор</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Клавиатура</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Мышь</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td colspan="2">Итого:</td>
+                <td>4</td>
+            </tr>
         </table>
     </section>
-    <footer class="footer" data-cy="hw-footer-pre">
-       <a class="url_end" href="https://it-incubator.io/">it-incubator</a>
+
+    <footer data-cy="hw-footer-pre">
+        <a class="footer-link" data-cy="hw-footer-link-pre" href="https://it-incubator.io/">it-incubator</a>
     </footer>
 </body>
 </html>
