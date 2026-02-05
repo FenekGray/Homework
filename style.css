@@ -37,22 +37,21 @@ hr {
 .name {
 width: 146px;
 height: 24px;
-color:white;
+font-weight: 700;
 font-size: 20px;
-line-height: 100%;
-letter-spacing: 0%;
+color: #fff;
 }
 
 .main_info {
     background-color: #FAFAFF;
     width: 1440px;
     height: 1024px;
+    padding: 60px 0;
 }
 
 .full_name {
     width: 552px;
     height: 58px;
-    padding: 60px 0;
     font-size: 38px;
     line-height: 100%;
     letter-spacing: 0%;
@@ -155,13 +154,15 @@ label {
     font-weight: 700;
     font-style: Bold;
     font-size: 14px;
-    color: #FAFAFF;
+    color: rgba(255, 255, 255, 1);
 
 }
 
 .table {
-    margin: 60px 0 100px;
+    margin: 60px 0;
     border: 5px;
+    border-collapse: collapse;
+    font-size: 14px;
     border-color: rgba(149, 161, 187, 1);
 }
 
@@ -172,15 +173,18 @@ td,th {
     font-size: 14px;
     line-height: 100%;
     letter-spacing: 0px;
-    padding: 5px;
+    padding: 12px 15px;
     border: 10px 10px;
     border-color: rgba(149, 161, 187, 1);
 }
 .footer {
     width: 1440px;
     height: 70px;
+    font-weight:400;
+    font-size: 14px;
+    text-decoration-line: none;
     background-color: #A3A7FF4D;
-    padding: 26px 0 27px 1px ;
+    padding: 26px 0;
 }
 .url_end {
 }
